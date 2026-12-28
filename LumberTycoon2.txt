@@ -1,1 +1,1 @@
-loadstring(game:HttpGet('https://raw.githubusercontent.com/DevKron/Kron_Hub/refs/heads/main/lt2new'))("")
+loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/77782eacd736a40175b5f07d98c7ef16.lua"))()
