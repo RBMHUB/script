@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://violencedistrict.mpanhub.me/"))()
+loadstring(game:HttpGet("https://getcodium.xyz/loader.luau"))()
